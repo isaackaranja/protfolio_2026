@@ -1,4 +1,4 @@
-// All site content lives here. Replace the [bracketed] placeholders with your own details.
+// Text for the homepage that isn't managed on the /admin pages.
 
 export const profile = {
   name: 'ISAAC KARANJA MURAYA',
@@ -14,7 +14,7 @@ export const profile = {
   // Linked from "How this site works" and the footer; leave empty to hide those links
   sourceUrl: 'https://github.com/isaackaranja/protfolio_2026',
   contactText:
-    "I'm currently looking for [full-time / contract] roles as a [role]. The quickest way to reach me is email.",
+    "I'm open to full-time and contract roles as a full-stack or backend engineer, remote or in Nairobi. The quickest way to reach me is email.",
 }
 
 // Projects, skills, experience, links and the profile photo are managed on the /admin pages
@@ -22,7 +22,7 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    '[How you got into software, what kind of problems you enjoy, and how you work with a team. Keep it human — two short paragraphs is plenty.]',
-    '[Something outside work — open source, teaching, a hobby — that tells employers who you are.]',
+    "I've been building software professionally since 2020, mostly for people who are far from a desk: dairy farmers, cooperatives, field agents and the lenders who serve them. At Sasa I worked across a Ruby on Rails platform on lending products, partner integrations, USSD menus that work on any phone, and offline-first tools that keep running when the network doesn't.",
+    "I care about software that holds up in the real world: fast queries, safe upgrades (I drove our move from Rails 5 to Rails 7) and features that make sense to the people using them. Lately I've been building with AI-assisted tools and LLM integrations. This site is a side project of mine too: Vue, Express and MongoDB, with an admin portal I use to keep it up to date.",
   ],
 }

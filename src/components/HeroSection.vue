@@ -31,7 +31,6 @@ onMounted(async () => {
   <section aria-labelledby="hero-title" class="container hero">
     <p class="status mono">
       <span aria-hidden="true" class="dot"></span>
-      hello {{ profile.name }}
       {{ profile.status }} · {{ profile.location }} · {{ profile.workMode }}
     </p>
     <h1 id="hero-title" class="title">
