@@ -26,9 +26,9 @@ services:
       - key: SESSION_SECRET
         generateValue: true
       - key: CORS_ORIGIN
-        value: https://isaac-portfolio.onrender.com
+        value: https://isaac-portfolio-gpfm.onrender.com
 
-  # Vue site — https://isaac-portfolio.onrender.com
+  # Vue site — https://isaac-portfolio-gpfm.onrender.com (isaac-portfolio was already taken)
   - type: web
     name: isaac-portfolio
     runtime: static
