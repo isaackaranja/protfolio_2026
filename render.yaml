@@ -8,6 +8,8 @@ services:
     name: isaac-portfolio-api
     runtime: node
     plan: free
+    # Same region as the MongoDB Atlas cluster (AWS us-east-1), so database calls stay fast
+    region: virginia
     rootDir: server
     buildCommand: npm ci --omit=dev
     startCommand: npm start
